@@ -1,0 +1,11 @@
+# Quartus build output
+quartus_tower/
+db/
+incremental_db/
+output_files/
+*.sof
+*.jic
+
+# Python
+__pycache__/
+.venv/
