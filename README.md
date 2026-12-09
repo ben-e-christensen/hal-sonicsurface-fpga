@@ -71,6 +71,22 @@ Windows, not from Quartus 13.1 on Linux.
 - `flags` bit 0 = twin trap.
 - The stock phase-frame path (`254`, 256 phase bytes, `253`) still works unchanged.
 
+## Demo videos
+
+<table>
+  <tr>
+    <td width="50%" align="center"><b>Stock setup: PC computes the phases</b><br>top reliable speed, ~80 trap updates/s</td>
+    <td width="50%" align="center"><b>New flash: FPGA computes the phases</b><br>top reliable speed, 1,000 trap updates/s</td>
+  </tr>
+  <tr>
+    <td><video src="https://github.com/user-attachments/assets/5f711353-49dc-4323-a9e1-b80c2a12e9d7" controls muted width="100%"></video></td>
+    <td><video src="https://github.com/user-attachments/assets/f8f9fd45-a75f-4a71-8037-84800b8ba57e" controls muted width="100%"></video></td>
+  </tr>
+  <tr>
+    <td colspan="2" align="center">Same bead, same 40 mm-radius circle, same session; only the update path changed. The new build moves the bead about <b>3× faster</b>.</td>
+  </tr>
+</table>
+
 ## Python control script (`python/`)
 
 ```
